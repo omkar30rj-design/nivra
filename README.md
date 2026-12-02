@@ -195,5 +195,5 @@ MIT — built with ❤️ for student mental health.
 
 ---
 > Last updated: 2 Dec 2026
-> Status: Actively maintained.
+> Status: Open for improvements.
 > Focus: Clean code & clear docs.
