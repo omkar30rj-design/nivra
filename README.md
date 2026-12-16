@@ -194,6 +194,6 @@ Set environment variables in Vercel dashboard:
 MIT — built with ❤️ for student mental health.
 
 ---
-> Last updated: 2 Dec 2026
+> Last updated: 16 Dec 2026
 > Status: Open for improvements.
 > Focus: Clean code & clear docs.
